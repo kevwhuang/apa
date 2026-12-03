@@ -1,6 +1,6 @@
 ---
 ends_at: 2024-12-04T21:00:00-06:00
-external_url: https://www.meetup.com/austinproduceralliance/events/298026224
+external_url: https://meetup.com/austinproduceralliance/events/298026224
 program: Assembly
 room: Antone's (16th floor)
 speaker: justin_m

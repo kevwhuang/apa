@@ -1,6 +1,6 @@
 ---
 ends_at: 2024-01-10T21:00:00-06:00
-external_url: https://www.meetup.com/austinproduceralliance/events/298026118
+external_url: https://meetup.com/austinproduceralliance/events/298026118
 program: Assembly
 room: Devvie (1st floor)
 starts_at: 2024-01-10T19:00:00-06:00

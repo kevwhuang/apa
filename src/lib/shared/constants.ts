@@ -235,7 +235,7 @@ const SETTINGS_ROUTE = '/settings';
 const SHARED_CACHE_CONTROL = 'public, durable, s-maxage=60, stale-while-revalidate=120';
 const SIGNED_URL_SECONDS = 3_600;
 const SIGN_IN_FIRST_MESSAGE = 'Sign in first.';
-const SITE_UPDATED = '2026-11-27T00:00:00-06:00';
+const SITE_UPDATED = '2026-12-02T00:00:00-06:00';
 const STATUS_SERVER_ERROR = 500;
 const STEPS_PER_BEAT = 4;
 

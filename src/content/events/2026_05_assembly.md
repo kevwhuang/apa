@@ -1,6 +1,6 @@
 ---
 ends_at: 2026-05-21T21:00:00-05:00
-external_url: https://www.meetup.com/austinproduceralliance/events/314271170
+external_url: https://meetup.com/austinproduceralliance/events/314271170
 program: Assembly
 room: Padawan (5th floor)
 speaker: vonryk

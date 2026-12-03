@@ -1,6 +1,6 @@
 ---
 ends_at: 2027-01-14T21:00:00-06:00
-external_url: https://meetup.com/austinproduceralliance
+external_url: https://meetup.com/austinproduceralliance/events/317680425
 program: Assembly
 room: Antone's (16th floor)
 starts_at: 2027-01-14T18:00:00-06:00

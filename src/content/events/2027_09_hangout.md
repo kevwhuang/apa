@@ -1,6 +1,6 @@
 ---
 ends_at: 2027-09-28T22:00:00-05:00
-external_url: https://meetup.com/austinproduceralliance
+external_url: https://meetup.com/austinproduceralliance/events/317681403
 program: Hangout
 starts_at: 2027-09-28T19:00:00-05:00
 title: ix 2027

@@ -1,6 +1,6 @@
 ---
 ends_at: 2025-01-16T21:00:00-06:00
-external_url: https://www.meetup.com/austinproduceralliance/events/305038925
+external_url: https://meetup.com/austinproduceralliance/events/305038925
 program: Assembly
 room: Antone's (16th floor)
 speaker: boomchii

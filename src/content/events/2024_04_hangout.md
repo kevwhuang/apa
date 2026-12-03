@@ -1,6 +1,6 @@
 ---
 ends_at: 2024-04-28T02:00:00-05:00
-external_url: https://www.meetup.com/austinproduceralliance/events/300582969
+external_url: https://meetup.com/austinproduceralliance/events/300582969
 program: Hangout
 starts_at: 2024-04-27T19:00:00-05:00
 title: House Party 2024

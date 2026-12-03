@@ -1,6 +1,6 @@
 ---
 ends_at: 2024-02-06T21:00:00-06:00
-external_url: https://www.meetup.com/austinproduceralliance/events/298026141
+external_url: https://meetup.com/austinproduceralliance/events/298026141
 program: Assembly
 room: Devvie (1st floor)
 speaker: henyx

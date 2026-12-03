@@ -1,6 +1,6 @@
 ---
 ends_at: 2027-11-23T22:00:00-06:00
-external_url: https://meetup.com/austinproduceralliance
+external_url: https://meetup.com/austinproduceralliance/events/317681419
 program: Hangout
 starts_at: 2027-11-23T19:00:00-06:00
 title: xi 2027

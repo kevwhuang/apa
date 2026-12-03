@@ -1,6 +1,6 @@
 ---
 ends_at: 2027-10-26T22:00:00-05:00
-external_url: https://meetup.com/austinproduceralliance
+external_url: https://meetup.com/austinproduceralliance/events/317681415
 program: Hangout
 starts_at: 2027-10-26T19:00:00-05:00
 title: x 2027

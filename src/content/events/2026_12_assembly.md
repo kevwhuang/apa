@@ -1,6 +1,6 @@
 ---
 ends_at: 2026-12-10T21:00:00-06:00
-external_url: https://www.meetup.com/austinproduceralliance/events/314555871
+external_url: https://meetup.com/austinproduceralliance/events/314555871
 program: Assembly
 room: Antone's (16th floor)
 starts_at: 2026-12-10T18:00:00-06:00

@@ -1,6 +1,6 @@
 ---
 ends_at: 2026-06-11T21:00:00-05:00
-external_url: https://www.meetup.com/austinproduceralliance/events/314555843
+external_url: https://meetup.com/austinproduceralliance/events/314555843
 program: Assembly
 room: Antone's (16th floor)
 speaker: alex_lacroix

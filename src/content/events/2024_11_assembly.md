@@ -1,6 +1,6 @@
 ---
 ends_at: 2024-11-13T21:00:00-06:00
-external_url: https://www.meetup.com/austinproduceralliance/events/298026222
+external_url: https://meetup.com/austinproduceralliance/events/298026222
 program: Assembly
 room: Padawan (5th floor)
 starts_at: 2024-11-13T19:00:00-06:00

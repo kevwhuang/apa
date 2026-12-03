@@ -1,6 +1,6 @@
 ---
 ends_at: 2023-03-20T21:00:00-05:00
-external_url: https://www.meetup.com/austinproduceralliance/events/289839159
+external_url: https://meetup.com/austinproduceralliance/events/289839159
 program: Assembly
 room: Padawan (5th floor)
 starts_at: 2023-03-20T19:00:00-05:00

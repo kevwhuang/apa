@@ -1,6 +1,6 @@
 ---
 ends_at: 2027-02-23T22:00:00-06:00
-external_url: https://meetup.com/austinproduceralliance
+external_url: https://meetup.com/austinproduceralliance/events/317681381
 program: Hangout
 starts_at: 2027-02-23T19:00:00-06:00
 title: ii 2027

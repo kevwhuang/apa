@@ -1,6 +1,6 @@
 ---
 ends_at: 2025-06-07T17:00:00-05:00
-external_url: https://www.meetup.com/austinproduceralliance/events/307999975
+external_url: https://meetup.com/austinproduceralliance/events/307999975
 program: Assembly
 room: Building 2000 Room 1420
 speaker: henyx

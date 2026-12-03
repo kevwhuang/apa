@@ -1,6 +1,6 @@
 ---
 ends_at: 2023-02-13T21:00:00-06:00
-external_url: https://www.meetup.com/austinproduceralliance/events/289839155
+external_url: https://meetup.com/austinproduceralliance/events/289839155
 program: Assembly
 room: Padawan (5th floor)
 speaker: asher_nu

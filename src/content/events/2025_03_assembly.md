@@ -1,6 +1,6 @@
 ---
 ends_at: 2025-03-20T21:00:00-05:00
-external_url: https://www.meetup.com/austinproduceralliance/events/305039040
+external_url: https://meetup.com/austinproduceralliance/events/305039040
 program: Assembly
 room: Antone's (16th floor)
 speaker: dreamshift

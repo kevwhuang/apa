@@ -1,6 +1,6 @@
 ---
 ends_at: 2025-02-13T21:00:00-06:00
-external_url: https://www.meetup.com/austinproduceralliance/events/305039006
+external_url: https://meetup.com/austinproduceralliance/events/305039006
 program: Assembly
 room: Antone's (16th floor)
 speaker: shane_hazleton

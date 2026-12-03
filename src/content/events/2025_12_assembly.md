@@ -1,6 +1,6 @@
 ---
 ends_at: 2025-12-11T21:00:00-06:00
-external_url: https://www.meetup.com/austinproduceralliance/events/305039061
+external_url: https://meetup.com/austinproduceralliance/events/305039061
 program: Assembly
 room: Padawan (5th floor)
 starts_at: 2025-12-11T18:00:00-06:00

@@ -1,6 +1,6 @@
 ---
 ends_at: 2024-04-10T21:00:00-05:00
-external_url: https://www.meetup.com/austinproduceralliance/events/298026162
+external_url: https://meetup.com/austinproduceralliance/events/298026162
 program: Assembly
 room: Devvie (1st floor)
 speaker: justin_m

@@ -1,6 +1,6 @@
 ---
 ends_at: 2026-09-10T21:00:00-05:00
-external_url: https://www.meetup.com/austinproduceralliance/events/314555862
+external_url: https://meetup.com/austinproduceralliance/events/314555862
 program: Assembly
 room: Antone's (16th floor)
 speaker: jameson_sutton

@@ -1,6 +1,6 @@
 ---
 ends_at: 2023-10-09T21:00:00-05:00
-external_url: https://www.meetup.com/austinproduceralliance/events/289839198
+external_url: https://meetup.com/austinproduceralliance/events/289839198
 program: Assembly
 room: Antone's (16th floor)
 speaker: alt_slauson

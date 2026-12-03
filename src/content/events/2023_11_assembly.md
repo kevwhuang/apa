@@ -1,6 +1,6 @@
 ---
 ends_at: 2023-11-13T21:00:00-06:00
-external_url: https://www.meetup.com/austinproduceralliance/events/289839200
+external_url: https://meetup.com/austinproduceralliance/events/289839200
 program: Assembly
 room: Antone's (16th floor)
 speaker: material_soul
